@@ -1,0 +1,2 @@
+# nico-nanobubble
+project details
